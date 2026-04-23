@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Bhandara_Center_Line.kml</name>
+	<StyleMap id="line1019">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#line1315</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#line1118</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="line1118">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>3</width>
+		</LineStyle>
+	</Style>
+	<Style id="line1315">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>3</width>
+		</LineStyle>
+	</Style>
+	<Placemark>
+		<description><![CDATA[0<BR><BR><B>ELEVATION</B> = 0.0]]></description>
+		<styleUrl>#line1019</styleUrl>
+		<LineString>
+			<coordinates>
+				79.4012141204,21.2421040034,0 79.4013228007,21.2425712244,0 79.4027476258,21.2427066596,0 79.4027572019,21.2412663735,0 79.39339988019999,21.2256657522,0 79.3881680703,21.2180104584,0 79.3868152669,21.2161080626,0 79.3777753812,21.2021244321,0 79.3773331566,21.2002115207,0 79.36758550579999,21.1943343181,0 79.366098373,21.1937927027,0 79.3642452185,21.1900737363,0 79.36260197129999,21.1881280194,0 79.3604660016,21.1827820354,0 79.3597080216,21.177977494,0 79.359181824,21.171277183,0 79.3611161733,21.1695344364,0 79.3623252072,21.1555813076,0 79.3695515261,21.1411458678,0 79.3697786843,21.1389676971,0 79.36878451929999,21.1301808718,0 79.3728607986,21.1031911213,0 79.38321905550001,21.0668175896,0 79.3881706658,21.0382316555,0 79.3880593451,21.0359058017,0 79.38848621229999,21.0048536745,0 79.38878771810001,20.9726086041,0 79.38865359490001,20.9302502641,0 79.38227444499999,20.8960258087,0 79.3766097843,20.8855110357,0 79.3689124891,20.8466617354,0 79.3706216607,20.8393075761,0 79.370261476,20.8359927065,0 79.3698662636,20.8351004891,0 
+			</coordinates>
+		</LineString>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	</Placemark>
+</Document>
+</kml>

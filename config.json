@@ -1,0 +1,10 @@
+{
+  "DEFAULT_GRID_SIZE": 5.0,
+  "TARGET_AREA_SQKM": 0.8,
+  "SAFETY_BUFFER_M": 30,
+  "INTERNAL_OVERLAP_M": 15,
+  "OFFSET_DIST": 30,
+  "EXTENSION_DIST": 30,
+  "OVERPASS_API_URL": "http://overpass-api.de/api/interpreter",
+  "OPEN_ELEVATION_API_URL": "https://api.open-elevation.com/api/v1/lookup"
+}

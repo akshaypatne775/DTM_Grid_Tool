@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Centreline_First_27KM.kml</name>
+	<Style id="line1003">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>3</width>
+		</LineStyle>
+	</Style>
+	<Style id="line1105">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>3</width>
+		</LineStyle>
+	</Style>
+	<StyleMap id="line1215">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#line1003</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#line1105</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark>
+		<description><![CDATA[0<BR><BR><B>ELEVATION</B> = 0.0]]></description>
+		<styleUrl>#line1215</styleUrl>
+		<gx:balloonVisibility>1</gx:balloonVisibility>
+		<LineString>
+			<coordinates>
+				79.55973535699999,20.7030646624,0 79.5606183278,20.702855884,0 79.56097097430001,20.7039809748,0 79.5572951425,20.7078871277,0 79.5462280034,20.7247860003,0 79.54465904520001,20.7265812005,0 79.5387345912,20.7301077212,0 79.53715662560001,20.7297054083,0 79.509804778,20.7427207324,0 79.4854836791,20.7505937532,0 79.48504538589999,20.752787423,0 79.45130152989999,20.768955317,0 79.4163232146,20.7811457042,0 79.3774620521,20.808395182,0 79.3752219535,20.8094332946,0 79.3731229767,20.8095712109,0 79.3709828531,20.8133885601,0 79.3712311573,20.8157837595,0 79.3728508084,20.8187505519,0 79.37425282309999,20.8194282938,0 79.3757603973,20.8202523679,0 79.37933068220001,20.8215305204,0 79.3807857027,20.8237921286,0 79.38066735370001,20.8249317579,0 79.37860959219999,20.826307357,0 79.37557676199999,20.8301521174,0 79.3742855425,20.8352171898,0 79.3724304962,20.8362227609,0 79.37103287079999,20.83568301,0 79.37068058129999,20.8348625817,0 
+			</coordinates>
+		</LineString>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	</Placemark>
+</Document>
+</kml>

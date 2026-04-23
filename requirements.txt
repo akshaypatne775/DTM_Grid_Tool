@@ -1,0 +1,13 @@
+rasterio
+numpy
+pandas
+ezdxf
+openpyxl
+colorama
+tqdm
+shapely
+pyproj
+pyshp
+simplekml
+lxml
+requests

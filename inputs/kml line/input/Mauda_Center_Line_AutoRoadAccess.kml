@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Flight Tracks (Auto-Road Access)</name>
+        <Folder id="2">
+            <Style id="5">
+                <LineStyle id="6">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="9">
+                <LineStyle id="10">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="13">
+                <IconStyle id="14">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="15">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 1 (FLAT)</name>
+            <Placemark id="4">
+                <name>Center Axis</name>
+                <styleUrl>#5</styleUrl>
+                <LineString id="3">
+                    <coordinates>79.3689386731,20.835305851699996,0.0 79.3693811268,20.836278273599998,0.0 79.369611989,20.839302095999997,0.0 79.3677274603,20.8453341008,0.0 79.3701746305,20.857625125299997,0.0 79.3698610684,20.871623700699995,0.0 79.3680200454,20.873390739,0.0 79.36574553398009,20.878790629994626,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="8">
+                <name>Drone Path</name>
+                <styleUrl>#9</styleUrl>
+                <LineString id="7">
+                    <coordinates>79.36982273039702,20.85733076874892,0.0 79.36988578294003,20.857647435287618,0.0 79.36957522456285,20.871510753922024,0.0 79.36777337250044,20.87324019144997,0.0 79.365477453742,20.87869088536477,0.0 79.36537132331688,20.8789428361255,0.0 79.36590748487849,20.879142325364114,0.0 79.36601361459888,20.878890374226312,0.0 79.36826671880672,20.873541286224018,0.0 79.37014691269397,20.871736647026843,0.0 79.37046347801086,20.85760281481901,0.0 79.36802351651356,20.845348119365923,0.0 79.36990322491171,20.839331503897057,0.0 79.36966516729913,20.83621351433924,0.0 79.36920368745733,20.8351992812184,0.0 79.36909032772444,20.83495013889888,0.0 79.36856029942702,20.835163279128096,0.0 79.3686736583945,20.83541242174548,0.0 79.36909708609089,20.83634303237303,0.0 79.3693207532381,20.839272687614883,0.0 79.36743140417953,20.84532008172557,0.0 79.36982273039702,20.85733076874892,0.0 79.36982273039702,20.85733076874892,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="12">
+                <name>Takeoff Point</name>
+                <description>Loc: 50% (854m to road)</description>
+                <styleUrl>#13</styleUrl>
+                <Point id="11">
+                    <coordinates>79.36982273039702,20.85733076874892,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <Style id="19">
+                <LineStyle id="20">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="23">
+                <LineStyle id="24">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="27">
+                <IconStyle id="28">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="29">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 2 (FLAT)</name>
+            <Placemark id="18">
+                <name>Center Axis</name>
+                <styleUrl>#19</styleUrl>
+                <LineString id="17">
+                    <coordinates>79.3659224165887,20.87837071153164,0.0 79.3649338731,20.8807174734,0.0 79.363844418,20.882166452499998,0.0 79.3507296591,20.9163336653,0.0 79.34964086905248,20.92075935888732,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="22">
+                <name>Drone Path</name>
+                <styleUrl>#23</styleUrl>
+                <LineString id="21">
+                    <coordinates>79.36576046634781,20.878019016198227,0.0 79.36565433693788,20.878270967216004,0.0 79.36467849038668,20.88058757819847,0.0 79.3635864258548,20.88204002436515,0.0 79.35045254528173,20.916256903699598,0.0 79.34935987657927,20.92069833066803,0.0 79.34929492272782,20.92096234208122,0.0 79.3498569088349,20.921084398344107,0.0 79.34992186178631,20.92082038665865,0.0 79.35100677323152,20.916410426468595,0.0 79.36410241059856,20.88229288027217,0.0 79.36518925627294,20.880847368247093,0.0 79.36619049662023,20.87847045544911,0.0 79.36629662532545,20.878218504054292,0.0 79.36576046634781,20.878019016198227,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="26">
+                <name>Takeoff Point</name>
+                <description>Default Start (9999m to road)</description>
+                <styleUrl>#27</styleUrl>
+                <Point id="25">
+                    <coordinates>79.36576046634781,20.878019016198227,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="30">
+            <Style id="33">
+                <LineStyle id="34">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="37">
+                <LineStyle id="38">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="41">
+                <IconStyle id="42">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="43">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 3 (FLAT)</name>
+            <Placemark id="32">
+                <name>Center Axis</name>
+                <styleUrl>#33</styleUrl>
+                <LineString id="31">
+                    <coordinates>79.34974912414235,20.920319339532497,0.0 79.3439514635,20.9438804883,0.0 79.3435452147,20.951281405100005,0.0 79.3422393475,20.9524019154,0.0 79.341197884489,20.964268941524804,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="36">
+                <name>Drone Path</name>
+                <styleUrl>#37</styleUrl>
+                <LineString id="35">
+                    <coordinates>79.34953308557557,20.91999429999977,0.0 79.34946813241916,20.920258311540096,0.0 79.34366470878624,20.943842700559895,0.0 79.34326323639102,20.95115635923197,0.0 79.34196116667745,20.95227360823304,0.0 79.34091037554109,20.964246677258426,0.0 79.34088667197265,20.964516731939067,0.0 79.34146169100408,20.96456126013927,0.0 79.34148539355849,20.964291205311593,0.0 79.34251752882321,20.952530222142734,0.0 79.34382719350518,20.951406450531014,0.0 79.34423821839349,20.943918275567253,0.0 79.35003011612616,20.920380367076955,0.0 79.35009506838257,20.920116355264383,0.0 79.34953308557557,20.91999429999977,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="40">
+                <name>Takeoff Point</name>
+                <description>Loc: 0% (943m to road)</description>
+                <styleUrl>#41</styleUrl>
+                <Point id="39">
+                    <coordinates>79.34953308557557,20.91999429999977,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="44">
+            <Style id="47">
+                <LineStyle id="48">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="51">
+                <LineStyle id="52">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="55">
+                <IconStyle id="56">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="57">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 4 (FLAT)</name>
+            <Placemark id="46">
+                <name>Center Axis</name>
+                <styleUrl>#47</styleUrl>
+                <LineString id="45">
+                    <coordinates>79.34123738932122,20.963818850229732,0.0 79.3405036242,20.972178237200005,0.0 79.34106279662348,21.008948444322357,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="50">
+                <name>Drone Path</name>
+                <styleUrl>#51</styleUrl>
+                <LineString id="49">
+                    <coordinates>79.34097358446255,20.96352653135946,0.0 79.34094988121832,20.963796586085873,0.0 79.34021495502554,20.972169018068026,0.0 79.34077425575725,21.008952311648233,0.0 79.34077837401117,21.009223253598872,0.0 79.34135545681018,21.009215518512114,0.0 79.34135133751168,21.008944576505957,0.0 79.34079229344677,20.97218745584505,0.0 79.34152489754568,20.96384111389401,0.0 79.34154859977592,20.963571059020577,0.0 79.34097358446255,20.96352653135946,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="54">
+                <name>Takeoff Point</name>
+                <description>Loc: 0% (578m to road)</description>
+                <styleUrl>#55</styleUrl>
+                <Point id="53">
+                    <coordinates>79.34097358446255,20.96352653135946,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="58">
+            <Style id="61">
+                <LineStyle id="62">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="65">
+                <LineStyle id="66">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="69">
+                <IconStyle id="70">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="71">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 5 (FLAT)</name>
+            <Placemark id="60">
+                <name>Center Axis</name>
+                <styleUrl>#61</styleUrl>
+                <LineString id="59">
+                    <coordinates>79.34105593194758,21.008496874341972,0.0 79.3411705086,21.016034443799995,0.0 79.3417433179,21.017402328899998,0.0 79.3422746369,21.035217322699992,0.0 79.34197470340001,21.0374638131,0.0 79.3439818212,21.039144836299997,0.0 79.34538923513271,21.052622364304863,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="64">
+                <name>Drone Path</name>
+                <styleUrl>#65</styleUrl>
+                <LineString id="63">
+                    <coordinates>79.34394173887395,21.04153834965141,0.0 79.34510195728993,21.052648801505253,0.0 79.34513011982898,21.052918477499016,0.0 79.34570467648908,21.052865602579438,0.0 79.34567651291007,21.0525959266116,0.0 79.34425807537771,21.03901308071638,0.0 79.34227993712544,21.037356333705468,0.0 79.34256376279505,21.035230457175526,0.0 79.3420303770296,21.017347322935564,0.0 79.34145831291548,21.015981224184497,0.0 79.34134447196533,21.008493006479313,0.0 79.34134035260821,21.008222064453506,0.0 79.34076327363924,21.008229799743834,0.0 79.34076739195183,21.008500741714123,0.0 79.34088270411544,21.016087662914433,0.0 79.34145625859469,21.017457334365428,0.0 79.34198551109259,21.03520418773577,0.0 79.3416694692718,21.037571291915764,0.0 79.34370556656111,21.039276591400213,0.0 79.34394173887395,21.04153834965141,0.0 79.34394173887395,21.04153834965141,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="68">
+                <name>Takeoff Point</name>
+                <description>Loc: 75% (1011m to road)</description>
+                <styleUrl>#69</styleUrl>
+                <Point id="67">
+                    <coordinates>79.34394173887395,21.04153834965141,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="72">
+            <Style id="75">
+                <LineStyle id="76">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="79">
+                <LineStyle id="80">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="83">
+                <IconStyle id="84">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="85">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 6 (FLAT)</name>
+            <Placemark id="74">
+                <name>Center Axis</name>
+                <styleUrl>#75</styleUrl>
+                <LineString id="73">
+                    <coordinates>79.34534229684641,21.052172904323175,0.0 79.3487065967,21.0843834751,0.0 79.3505773522,21.0854096759,0.0 79.35314300215109,21.095899647074496,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="78">
+                <name>Drone Path</name>
+                <styleUrl>#79</styleUrl>
+                <LineString id="77">
+                    <coordinates>79.34984566042253,21.08532216884005,0.0 79.35032387949113,21.08558449285337,0.0 79.352861581281,21.09596026887374,0.0 79.35292617876812,21.09622436897321,0.0 79.35348902128791,21.09610312474304,0.0 79.35342442282555,21.0958390247926,0.0 79.35083082432855,21.085234858525293,0.0 79.34897955243159,21.084219348302458,0.0 79.34562957375715,21.052146466651525,0.0 79.34560141035263,21.05187679066727,0.0 79.34502685750566,21.05192966549179,0.0 79.34505501987024,21.05219934150197,0.0 79.34843364038791,21.084547601415665,0.0 79.34984566042253,21.08532216884005,0.0 79.34984566042253,21.08532216884005,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="82">
+                <name>Takeoff Point</name>
+                <description>Loc: 75% (57m to road)</description>
+                <styleUrl>#83</styleUrl>
+                <Point id="81">
+                    <coordinates>79.34984566042253,21.08532216884005,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="86">
+            <Style id="89">
+                <LineStyle id="90">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="93">
+                <LineStyle id="94">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="97">
+                <IconStyle id="98">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="99">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 7 (FLAT)</name>
+            <Placemark id="88">
+                <name>Center Axis</name>
+                <styleUrl>#89</styleUrl>
+                <LineString id="87">
+                    <coordinates>79.35303533929455,21.095459480327325,0.0 79.3580958243,21.1161462143,0.0 79.3617355753,21.132672614799997,0.0 79.3614063132,21.1352744209,0.0 79.3594803163,21.136820522899995,0.0 79.3590816878,21.137942157699996,0.0 79.35898369547792,21.138817825280956,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="92">
+                <name>Drone Path</name>
+                <styleUrl>#93</styleUrl>
+                <LineString id="91">
+                    <coordinates>79.35268932227166,21.095256001856253,0.0 79.35275391923717,21.095520102002393,0.0 79.3578136588976,21.116203951472052,0.0 79.36144324838885,21.13268436113296,0.0 79.3611328141837,21.13513735485764,0.0 79.35923166923823,21.13666350351178,0.0 79.35879773342252,21.137884478001176,0.0 79.35869645087581,21.138789532066387,0.0 79.35866629293109,21.13905901857845,0.0 79.35924078329293,21.13911560469467,0.0 79.35927094022485,21.138846118014964,0.0 79.35936564243103,21.137999836936313,0.0 79.35972896390074,21.13697754195426,0.0 79.36167981274293,21.13541148653101,0.0 79.36202790220233,21.132660867959157,0.0 79.3583779895171,21.11608847664323,0.0 79.35331675915633,21.095398858169624,0.0 79.35325216121561,21.095134758172495,0.0 79.35268932227166,21.095256001856253,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="96">
+                <name>Takeoff Point</name>
+                <description>Loc: 0% (197m to road)</description>
+                <styleUrl>#97</styleUrl>
+                <Point id="95">
+                    <coordinates>79.35268932227166,21.095256001856253,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="100">
+            <Style id="103">
+                <LineStyle id="104">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="107">
+                <LineStyle id="108">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="111">
+                <IconStyle id="112">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="113">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 8 (FLAT)</name>
+            <Placemark id="102">
+                <name>Center Axis</name>
+                <styleUrl>#103</styleUrl>
+                <LineString id="101">
+                    <coordinates>79.35903395755328,21.138368680908478,0.0 79.3588816836,21.139729397200004,0.0 79.3588187643,21.1410353639,0.0 79.3554910797,21.1757810163,0.0 79.354746567,21.180271861299996,0.0 79.35621416876471,21.182999468876982,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="106">
+                <name>Drone Path</name>
+                <styleUrl>#107</styleUrl>
+                <LineString id="105">
+                    <coordinates>79.35877687135365,21.138070901266346,0.0 79.35874671379516,21.138340387833615,0.0 79.35859354074215,21.13970911494951,0.0 79.35853052088872,21.141017116549264,0.0 79.35520418028308,21.175748040003786,0.0 79.35444683533231,21.180316232235363,0.0 79.35595624196776,21.183121547096857,0.0 79.35608640402766,21.183363455205107,0.0 79.35660225790421,21.183119297992274,0.0 79.35647209515962,21.18287739023405,0.0 79.35504629852713,21.180227489821018,0.0 79.35577797927972,21.17581399211729,0.0 79.35910700781808,21.14105361076428,0.0 79.35916982657245,21.139749678964925,0.0 79.35932120145623,21.1383969735028,0.0 79.35935135800197,21.138127486767896,0.0 79.35877687135365,21.138070901266346,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="110">
+                <name>Takeoff Point</name>
+                <description>Loc: 0% (105m to road)</description>
+                <styleUrl>#111</styleUrl>
+                <Point id="109">
+                    <coordinates>79.35877687135365,21.138070901266346,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="114">
+            <Style id="117">
+                <LineStyle id="118">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="121">
+                <LineStyle id="122">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="125">
+                <IconStyle id="126">
+                    <colorMode>normal</colorMode>
+                    <scale>1.0</scale>
+                    <heading>0</heading>
+                    <Icon id="127">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/cabs.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Segment 9 (FLAT)</name>
+            <Placemark id="116">
+                <name>Center Axis</name>
+                <styleUrl>#117</styleUrl>
+                <LineString id="115">
+                    <coordinates>79.35599723232107,21.18259628881195,0.0 79.360422565,21.1908203904,0.0 79.3621355269,21.192684398500003,0.0 79.3636360398,21.199700635600003,0.0 79.36472603360001,21.2004795947,0.0 79.3650575016,21.200573853199998,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="120">
+                <name>Drone Path</name>
+                <styleUrl>#121</styleUrl>
+                <LineString id="119">
+                    <coordinates>79.35815596481099,21.187209653388063,0.0 79.3601805839075,21.190972126946928,0.0 79.36186715326738,21.19280741974609,0.0 79.36337418108866,21.19985417678595,0.0 79.36459233359717,21.20072472515731,0.0 79.36497365435721,21.200833160254696,0.0 79.36525016604523,21.200911790468748,0.0 79.36541785937102,21.200393175964415,0.0 79.36514134851969,21.200314546077102,0.0 79.36485973313937,21.20023446410144,0.0 79.36389789798798,21.199547093970185,0.0 79.36240390011199,21.19256137679689,0.0 79.36066454561227,21.190668653471672,0.0 79.3562551581454,21.182474210460693,0.0 79.35612499647293,21.182232302490906,0.0 79.35560914510692,21.18247645842035,0.0 79.35573930609469,21.18271836674014,0.0 79.35815596481099,21.187209653388063,0.0 79.35815596481099,21.187209653388063,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="124">
+                <name>Takeoff Point</name>
+                <description>Loc: 25% (65m to road)</description>
+                <styleUrl>#125</styleUrl>
+                <Point id="123">
+                    <coordinates>79.35815596481099,21.187209653388063,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
